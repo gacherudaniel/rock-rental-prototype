@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-text-size-adjust: 100%; }
+body { @apply bg-page text-slate-900 antialiased; font-feature-settings: 'cv11', 'ss01'; }
+:focus-visible { outline-color: #0F766E; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { scrollbar-width: none; }
+
+@media print {
+  body.printing > *:not([data-radix-portal]) { display: none !important; }
+  body.printing [data-radix-portal] * { visibility: hidden; }
+  body.printing .print-area, body.printing .print-area * { visibility: visible; }
+  body.printing .print-area { position: fixed; inset: 0; border: 0 !important; max-width: none !important; padding: 16mm !important; }
+}
